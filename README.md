@@ -91,3 +91,7 @@ tests/test_smoke.py       sanity checks on the trained model
 ## Caveats
 
 The features are intentionally minimal. A serious version would also include team strength priors (vegas spread, EPA-per-play), weather, and home/away. Adding any of those would close the gap to the published nflfastR WP model, which lives around AUC 0.86 on the same kind of holdout.
+
+## License
+
+MIT
