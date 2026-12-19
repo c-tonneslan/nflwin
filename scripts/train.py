@@ -6,8 +6,10 @@ Two models for comparison:
   - gradient-boosted trees, which handle the obvious non-linearities (e.g.
     score margin near zero in the 4th quarter dominates everything)
 
-Split is by season: train 2018-2022, hold out 2023. No play from a test game
-ever leaks into training.
+Split is by season: train 2018-2021, use 2022 as the validation set for xgb
+early stopping, hold out 2023 as the test set. No play from a test game ever
+leaks into training or early stopping. The score-only baseline is a fixed
+logistic curve (slope 0.16 on score_differential), not a fitted model.
 """
 
 import argparse
