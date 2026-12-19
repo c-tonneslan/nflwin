@@ -1,5 +1,7 @@
 # nflwin
 
+[![CI](https://github.com/c-tonneslan/nflwin/actions/workflows/ci.yml/badge.svg)](https://github.com/c-tonneslan/nflwin/actions/workflows/ci.yml)
+
 An NFL in-game win probability model built from 225,530 plays across the 2018-2023 seasons: trained on 2018-2021 (148,232 plays), with 2022 (38,365 plays) held out as the XGBoost early-stopping validation set, and tested on all of 2023. Two models for comparison: a plain logistic regression and a gradient-boosted tree ensemble (XGBoost). Charts and findings are below.
 
 The data is nflfastR's public play-by-play, pulled from the [nflverse-data](https://github.com/nflverse/nflverse-data) releases. Nothing fancy on the data side, just the standard game-state features you'd find on a betting board.
